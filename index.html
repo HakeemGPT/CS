@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Computer Science Courses at Al-Quds Bard College</title>
+  <meta name="description" content="Self-paced computer science courses by Dr. Yazid M. Albadarin: definitions, worked examples, interactive simulations, hands-on activities, glossaries and checkpoint questions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=140">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Yazid M. Albadarin","honorificPrefix":"Dr.",
+   "jobTitle":"Acting Head of the Computer Science Program","worksFor":{"@type":"CollegeOrUniversity","name":"Al-Quds Bard College, Al-Quds University"},
+   "alumniOf":{"@type":"CollegeOrUniversity","name":"University of Eastern Finland"},"url":"https://yazidmohammad.info",
+   "sameAs":["https://www.linkedin.com/in/yazid-albadarin-4828212a7","https://www.researchgate.net/profile/Yazid-Albadarin","https://orcid.org/0009-0005-8068-8902","https://sites.uef.fi/learning-analytics/members/yazid/","https://www.facebook.com/abu.ghynaa"]}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head dark overlay">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">CS</span>
+      <span class="brand-name">Computer Science Courses<small>at Al-Quds Bard College</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#courses">Courses</a>
+      <a href="#lessons">How lessons work</a>
+      <a href="#self-study">Studying alone</a>
+      <a href="#about">The college</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO (fills the first screen) ============ -->
+  <section class="hero">
+    <svg class="hero-bg" id="hero-bg" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+    <div class="hero-shade" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <h1>Understand It.<br> <span class="mark">Don't Just</span> <span class="nowrap">Memorise It.</span></h1>
+      <p class="hero-sub">Self-paced Computer Science Courses</p>
+      <p class="lede">Every idea comes with a precise definition, worked examples, an interactive simulation, hands-on practice, a glossary and checkpoint questions, written so you can learn it properly on your own.</p>
+
+      <div class="glass pill">
+        <span>Dr. Yazid M. Albadarin</span>
+        <i aria-hidden="true"></i>
+        <span>Al-Quds Bard College</span>
+      </div>
+
+      <div class="stats" role="list">
+        <div class="glass stat" role="listitem"><b><span data-count="11" data-pad="2">11</span></b><small>Courses</small></div>
+        <div class="glass stat" role="listitem"><b><span data-count="6" data-pad="2">06</span></b><small>Parts per lesson</small></div>
+        <div class="glass stat" role="listitem"><b><span data-count="24">24</span>/<span data-count="7">7</span></b><small>Access</small></div>
+        <div class="glass stat" role="listitem"><b><span data-count="0" data-from="9">0</span></b><small>Logins needed</small></div>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn accent" href="#courses">Browse the courses <span class="arrow">→</span></a>
+        <a class="btn ghost-light" href="courses/computational-argumentation/lessons/what-is-an-argument.html">Try a sample lesson</a>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#courses" aria-label="Scroll to the courses"><span></span></a>
+  </section>
+
+  <!-- ============ LESSON PATH ============ -->
+  <div class="path">
+    <div class="wrap">
+      <div class="path-title">Every lesson,<br>six steps<small>always in the same order</small></div>
+      <ol>
+        <li><span>01</span>Definition</li>
+        <li><span>02</span>Examples</li>
+        <li><span>03</span>Simulation</li>
+        <li><span>04</span>Hands-on</li>
+        <li><span>05</span>Glossary</li>
+        <li><span>06</span>Checkpoint</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- ============ COURSES ============ -->
+  <section class="block" id="courses">
+    <div class="wrap">
+      <div class="block-head">
+        <div>
+          <span class="label">The catalogue</span>
+          <h2>Courses</h2>
+        </div>
+        <p>Eleven courses across AI, programming, data, games and technology in society. Each is published lesson by lesson: start an open course today, and the others will appear here as they're ready.</p>
+      </div>
+
+      <!-- Open now: featured -->
+      <a class="course-feature" href="courses/computational-argumentation/index.html">
+        <div class="cover" style="background:var(--c-arg-deep)">
+          <span class="num">COURSE 01</span>
+          <svg viewBox="10 -26 380 276" preserveAspectRatio="xMidYMid meet" role="img" aria-label="An argument diagram: two premises support a claim, an objection attacks the claim, and a rebuttal attacks the objection">
+              <defs>
+                <marker id="arg-sup" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#fff"/></marker>
+                <marker id="arg-att" viewBox="0 0 4 14" refX="2" refY="7" markerWidth="4" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 0 V14" stroke="#ffd84d" stroke-width="3.5"/></marker>
+                <marker id="arg-att-w" viewBox="0 0 4 14" refX="2" refY="7" markerWidth="4" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 0 V14" stroke="#fff" stroke-width="3.5"/></marker>
+              </defs>
+              <g fill="none" stroke-width="2.5">
+                <path d="M84 158 L170 80" stroke="#fff" marker-end="url(#arg-sup)"/>
+                <path d="M204 158 L204 82" stroke="#fff" marker-end="url(#arg-sup)"/>
+                <path d="M300 112 L268 70" stroke="#ffd84d" stroke-dasharray="6 5" marker-end="url(#arg-att)"/>
+                <path d="M326 194 L326 152" stroke="#fff" stroke-dasharray="6 5" marker-end="url(#arg-att-w)"/>
+              </g>
+              <g font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="10" letter-spacing="1.2">
+                <rect x="134" y="22" width="132" height="54" rx="10" fill="#fff"/>
+                <text x="150" y="42" fill="#13203a">CLAIM</text>
+                <rect x="150" y="52" width="100" height="5" rx="2.5" fill="#2b4fd8" opacity=".45"/><rect x="150" y="62" width="70" height="5" rx="2.5" fill="#2b4fd8" opacity=".45"/>
+                <rect x="28" y="160" width="112" height="50" rx="10" fill="#13203a" stroke="#fff" stroke-width="2"/>
+                <text x="42" y="179" fill="#fff">PREMISE</text>
+                <rect x="42" y="188" width="84" height="4.5" rx="2.25" fill="#fff" opacity=".4"/><rect x="42" y="197" width="58" height="4.5" rx="2.25" fill="#fff" opacity=".4"/>
+                <rect x="150" y="160" width="112" height="50" rx="10" fill="#13203a" stroke="#fff" stroke-width="2"/>
+                <text x="164" y="179" fill="#fff">PREMISE</text>
+                <rect x="164" y="188" width="84" height="4.5" rx="2.25" fill="#fff" opacity=".4"/><rect x="164" y="197" width="64" height="4.5" rx="2.25" fill="#fff" opacity=".4"/>
+                <rect x="268" y="102" width="116" height="50" rx="10" fill="#ffd84d"/>
+                <text x="282" y="121" fill="#13203a">OBJECTION</text>
+                <rect x="282" y="130" width="86" height="4.5" rx="2.25" fill="#13203a" opacity=".35"/><rect x="282" y="139" width="60" height="4.5" rx="2.25" fill="#13203a" opacity=".35"/>
+                <rect x="272" y="196" width="108" height="46" rx="10" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>
+                <text x="286" y="214" fill="#fff">REBUTTAL</text>
+                <rect x="286" y="223" width="76" height="4.5" rx="2.25" fill="#fff" opacity=".4"/>
+              </g>
+            </svg>
+        </div>
+        <div class="body">
+          <span class="tag open">Open now · Chapters 1–14</span>
+          <h3>Computational Argumentation</h3>
+          <p>How can a machine find, judge, reason with and write arguments? From claims and premises to argument mining, attack graphs, stance, quality and argument generation, with Python labs and an interactive simulation in every lesson.</p>
+          <dl class="feature-facts">
+            <div><dt>Subject</dt><dd>AI · NLP · Reasoning</dd></div>
+            <div><dt>Format</dt><dd>Self-paced, online</dd></div>
+            <div><dt>Per lesson</dt><dd>45–75 minutes</dd></div>
+          </dl>
+          <span class="btn accent">Start the course <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <div class="catalogue-bar">
+        <h3>More courses <span>4 newly open · 1 in preparation</span></h3>
+        <div class="filters" role="group" aria-label="Filter courses by area">
+          <button type="button" class="on" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="ai" aria-pressed="false">AI</button>
+          <button type="button" data-filter="prog" aria-pressed="false">Programming</button>
+          <button type="button" data-filter="data" aria-pressed="false">Data &amp; networks</button>
+          <button type="button" data-filter="media" aria-pressed="false">Games &amp; media</button>
+          <button type="button" data-filter="society" aria-pressed="false">Technology &amp; society</button>
+        </div>
+      </div>
+
+      <div class="course-grid">
+        <a class="course-card" data-cat="media" href="courses/video-games/index.html">
+          <div class="cover" style="background:var(--c-games-deep)">
+            <span class="num">COURSE 02</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <g fill="#fff" opacity=".14">
+                <rect x="0" y="0" width="400" height="250" fill="url(#px)"/>
+              </g>
+              <defs><pattern id="px" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="19" height="19" fill="#fff" opacity=".35"/></pattern></defs>
+              <g fill="#13203a" opacity=".85">
+                <rect x="0" y="210" width="400" height="40"/>
+                <rect x="140" y="130" width="100" height="20"/>
+                <rect x="300" y="170" width="60" height="40"/>
+              </g>
+              <g fill="#ffd84d">
+                <rect x="160" y="100" width="20" height="20"/><rect x="200" y="100" width="20" height="20"/>
+                <circle cx="330" cy="140" r="8"/><circle cx="60" cy="150" r="8"/><circle cx="90" cy="130" r="8"/>
+              </g>
+              <g fill="#fff">
+                <rect x="60" y="170" width="24" height="40"/><rect x="64" y="176" width="6" height="6" fill="#13203a"/><rect x="76" y="176" width="6" height="6" fill="#13203a"/>
+              </g>
+              <path d="M84 180 q40 -70 76 -60" stroke="#fff" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+            </svg>
+          </div>
+          <div class="body">
+            <span class="tag open">Open now · Chapters 1–12</span>
+            <h3>Thinking about Video Games</h3>
+            <p>Think like a game designer while you build your own 2D platformer in Unity, one feature at a time.</p>
+            <div class="foot"><span>Game design · Unity</span><span class="go">Start <span class="arrow">→</span></span></div>
+          </div>
+        </a>
+        <a class="course-card" data-cat="ai" href="courses/generative-ai/index.html">
+          <div class="cover" style="background:var(--c-genai-deep)">
+            <span class="num">COURSE 03</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <g stroke="#fff" stroke-width="1.2" opacity=".35">
+                <path d="M150 60 L230 40 M150 60 L230 100 M150 60 L230 160 M150 125 L230 40 M150 125 L230 100 M150 125 L230 160 M150 125 L230 220 M150 190 L230 100 M150 190 L230 160 M150 190 L230 220"/>
+                <path d="M230 40 L320 90 M230 100 L320 90 M230 160 L320 90 M230 100 L320 160 M230 160 L320 160 M230 220 L320 160"/>
+              </g>
+              <g fill="#fff">
+                <circle cx="150" cy="60" r="11"/><circle cx="150" cy="125" r="11"/><circle cx="150" cy="190" r="11"/>
+                <circle cx="230" cy="40" r="11"/><circle cx="230" cy="100" r="11"/><circle cx="230" cy="160" r="11"/><circle cx="230" cy="220" r="11"/>
+              </g>
+              <circle cx="320" cy="90" r="13" fill="#ffd84d"/><circle cx="320" cy="160" r="13" fill="#fff"/>
+              <g fill="#fff" opacity=".7">
+                <circle cx="30" cy="40" r="2.5"/><circle cx="62" cy="72" r="3"/><circle cx="44" cy="120" r="2"/><circle cx="88" cy="96" r="2.5"/><circle cx="24" cy="170" r="3"/>
+                <circle cx="70" cy="200" r="2"/><circle cx="100" cy="150" r="3"/><circle cx="52" cy="230" r="2.5"/><circle cx="110" cy="50" r="2"/><circle cx="96" cy="220" r="2.5"/>
+              </g>
+            </svg>
+          </div>
+          <div class="body">
+            <span class="tag open">Open now · Chapters 1–12</span>
+            <h3>Generative AI: Techniques, Models and Applications</h3>
+            <p>From probability and embeddings to transformers and diffusion: what these models do, and where they fail.</p>
+            <div class="foot"><span>Machine learning</span><span class="go">Start <span class="arrow">→</span></span></div>
+          </div>
+        </a>
+        <a class="course-card" data-cat="prog" href="courses/intro-cs-1/index.html">
+          <div class="cover" style="background:var(--c-cs1-deep)">
+            <span class="num">COURSE 04</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <g fill="#fff" opacity=".08"><circle cx="350" cy="30" r="90"/></g>
+  <rect x="52" y="38" width="296" height="178" rx="14" fill="#13203a" stroke="rgba(255,255,255,.25)"/>
+  <rect x="52" y="38" width="296" height="30" rx="14" fill="#1b2a4d"/><rect x="52" y="56" width="296" height="12" fill="#1b2a4d"/>
+  <circle cx="72" cy="53" r="5" fill="#ff7676"/><circle cx="90" cy="53" r="5" fill="#ffd84d"/><circle cx="108" cy="53" r="5" fill="#3ccf91"/>
+  <text x="200" y="57" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#8f9ab8">Main.java</text>
+  <g font-family="JetBrains Mono, monospace" font-size="13">
+    <text x="70" y="96"><tspan fill="#b197fc">public class</tspan><tspan fill="#fff"> Main {</tspan></text>
+    <text x="88" y="120"><tspan fill="#b197fc">static void</tspan><tspan fill="#ffd84d"> main</tspan><tspan fill="#fff">(...) {</tspan></text>
+    <text x="106" y="144"><tspan fill="#fff">int</tspan><tspan fill="#c9d1e6"> x = </tspan><tspan fill="#3cc8d2">42</tspan><tspan fill="#c9d1e6">;</tspan></text>
+    <text x="106" y="168"><tspan fill="#c9d1e6">System.out.println(</tspan><tspan fill="#3ccf91">x</tspan><tspan fill="#c9d1e6">);</tspan></text>
+    <text x="88" y="192" fill="#fff">}</text>
+  </g>
+  <rect x="128" y="182" width="2" height="15" fill="#ffd84d"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></rect></svg>
+          </div>
+          <div class="body">
+            <span class="tag open">Open now · Chapters 1–7</span>
+            <h3>Introduction to CS I: Java Fundamentals</h3>
+            <p>Your first steps in programming: variables, decisions, loops, files, methods and classes, written and run in Java.</p>
+            <div class="foot"><span>Programming · Java</span><span class="go">Start <span class="arrow">→</span></span></div>
+          </div>
+        </a>
+        <a class="course-card" data-cat="prog" href="courses/intro-cs-2/index.html">
+          <div class="cover" style="background:var(--c-cs2-deep)">
+            <span class="num">COURSE 05</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <g fill="none" stroke="#fff" stroke-width="2" opacity=".9">
+    <path d="M200 112 V136 M120 136 H280 M120 136 V150 M280 136 V150"/>
+    <path d="M192 104 l8 -12 l8 12 z" fill="#fff"/>
+  </g>
+  <g>
+    <rect x="130" y="26" width="140" height="66" rx="8" fill="#13203a" stroke="#fff" stroke-width="2"/>
+    <path d="M130 50 H270" stroke="rgba(255,255,255,.35)"/>
+    <text x="200" y="43" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#ffd84d">Shape</text>
+    <text x="142" y="66" font-family="JetBrains Mono, monospace" font-size="10" fill="#c9d1e6">- name: String</text>
+    <text x="142" y="82" font-family="JetBrains Mono, monospace" font-size="10" fill="#c9d1e6">+ area(): double</text>
+  </g>
+  <g font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700" text-anchor="middle">
+    <rect x="56" y="150" width="128" height="44" rx="8" fill="#13203a" stroke="#fff" stroke-width="2"/><text x="120" y="176" fill="#fff">Circle</text>
+    <rect x="216" y="150" width="128" height="44" rx="8" fill="#13203a" stroke="#fff" stroke-width="2"/><text x="280" y="176" fill="#fff">Rectangle</text>
+  </g>
+  <g fill="#fff" opacity=".85">
+    <rect x="70" y="214" width="26" height="18" rx="3"/><rect x="112" y="214" width="26" height="18" rx="3"/><rect x="154" y="214" width="26" height="18" rx="3" fill="#ffd84d"/>
+  </g>
+  <g stroke="#fff" stroke-width="2" opacity=".85"><path d="M96 223 h12 M138 223 h12"/></g></svg>
+          </div>
+          <div class="body">
+            <span class="tag open">Open now · Chapters 1–6</span>
+            <h3>Introduction to CS II: Java Fundamentals</h3>
+            <p>The second Java course: arrays and ArrayLists, more about classes, strings, inheritance and interfaces, exceptions and files, and recursion.</p>
+            <div class="foot"><span>Programming · Java</span><span class="go">Start <span class="arrow">→</span></span></div>
+          </div>
+        </a>
+        <a class="course-card" data-cat="society" href="courses/innovation/index.html">
+          <div class="cover" style="background:var(--c-innov-deep)">
+            <span class="num">COURSE 06</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <g stroke="rgba(255,255,255,.18)"><path d="M40 210 H370 M40 170 H370 M40 130 H370 M40 90 H370"/></g>
+  <g fill="#fff" opacity=".9">
+    <rect x="60" y="180" width="34" height="30" rx="4"/><rect x="110" y="160" width="34" height="50" rx="4"/><rect x="160" y="130" width="34" height="80" rx="4"/><rect x="210" y="100" width="34" height="110" rx="4"/>
+  </g>
+  <path d="M60 170 L127 146 L177 118 L227 84 L268 56" fill="none" stroke="#ffd84d" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M256 50 L272 54 L266 70" fill="none" stroke="#ffd84d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(318 138)">
+    <circle r="40" fill="#ffd84d" opacity=".18"/>
+    <path d="M0 -30 a22 22 0 0 1 13 40 v9 h-26 v-9 a22 22 0 0 1 13 -40z" fill="#ffd84d"/>
+    <rect x="-11" y="22" width="22" height="5" rx="2" fill="#fff"/><rect x="-8" y="30" width="16" height="5" rx="2" fill="#fff"/>
+    <path d="M-6 6 l6 -10 l6 10" fill="none" stroke="#13203a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></svg>
+          </div>
+          <div class="body">
+            <span class="tag open">Open now · Chapters 1–10</span>
+            <h3>Technology, Innovation, and Entrepreneurship</h3>
+            <p>How technological ideas become solutions people use: kinds of innovation, adoption, design thinking, business models and a hands-on venture lab.</p>
+            <div class="foot"><span>Innovation · Business</span><span class="go">Start <span class="arrow">→</span></span></div>
+          </div>
+        </a>
+        <a class="course-card" data-cat="society" href="courses/emerging-technologies/index.html">
+          <div class="cover" style="background:var(--c-emerg-deep)">
+            <span class="num">COURSE 07</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#fff" stroke-width="1.6" opacity=".45" fill="none"><path d="M200 128 L70 60"/><path d="M200 128 L330 60"/><path d="M200 128 L52 170"/><path d="M200 128 L348 170"/><path d="M200 128 L130 222"/><path d="M200 128 L270 222"/><path d="M70 60 L52 170 M330 60 L348 170 M130 222 L270 222"/></g><g transform="translate(200 128)"><rect x="-38" y="-38" width="76" height="76" rx="12" fill="#13203a" stroke="#fff" stroke-width="2.5"/><rect x="-20" y="-20" width="40" height="40" rx="6" fill="#ffd84d"/><path d="M-20 -38 v-12 M-20 38 v12 M-38 -20 h-12 M38 -20 h12" stroke="#fff" stroke-width="2.5"/><path d="M0 -38 v-12 M0 38 v12 M-38 0 h-12 M38 0 h12" stroke="#fff" stroke-width="2.5"/><path d="M20 -38 v-12 M20 38 v12 M-38 20 h-12 M38 20 h12" stroke="#fff" stroke-width="2.5"/></g><g fill="#fff"><circle cx="70" cy="49" r="7"/><path d="M58 72 a12 12 0 0 1 24 0z"/></g><g fill="#ffd84d"><circle cx="330" cy="49" r="7"/><path d="M318 72 a12 12 0 0 1 24 0z"/></g><g fill="#fff"><circle cx="52" cy="159" r="7"/><path d="M40 182 a12 12 0 0 1 24 0z"/></g><g fill="#fff"><circle cx="348" cy="159" r="7"/><path d="M336 182 a12 12 0 0 1 24 0z"/></g><g fill="#fff"><circle cx="130" cy="211" r="7"/><path d="M118 234 a12 12 0 0 1 24 0z"/></g><g fill="#fff"><circle cx="270" cy="211" r="7"/><path d="M258 234 a12 12 0 0 1 24 0z"/></g></svg>
+          </div>
+          <div class="body">
+            <span class="tag open">Open now · Chapters 1–12</span>
+            <h3>Emerging Technologies and Social Sciences</h3>
+            <p>How AI, generative AI, AR and VR, robots, the Internet of Things and big data change how we live, learn and work, and who gains or is left out. No technical background needed.</p>
+            <div class="foot"><span>Technology · Society</span><span class="go">Start <span class="arrow">→</span></span></div>
+          </div>
+        </a>
+        <a class="course-card" data-cat="data" href="courses/social-network-analysis/index.html">
+          <div class="cover" style="background:var(--c-sna-deep)">
+            <span class="num">COURSE 08</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <g stroke="#fff" stroke-width="1.6" opacity=".45">
+                <path d="M90 80 L130 130 M90 80 L60 140 M60 140 L130 130 M130 130 L100 185 M60 140 L100 185"/>
+                <path d="M290 70 L330 120 M290 70 L250 115 M250 115 L330 120 M330 120 L300 170 M250 115 L300 170"/>
+                <path d="M200 200 L240 215 M200 200 L170 225"/>
+              </g>
+              <g stroke="#ffd84d" stroke-width="2.4"><path d="M130 130 L200 125 L250 115 M200 125 L200 200"/></g>
+              <g fill="#fff">
+                <circle cx="90" cy="80" r="10"/><circle cx="60" cy="140" r="8"/><circle cx="130" cy="130" r="12"/><circle cx="100" cy="185" r="8"/>
+                <circle cx="290" cy="70" r="9"/><circle cx="250" cy="115" r="12"/><circle cx="330" cy="120" r="10"/><circle cx="300" cy="170" r="8"/>
+                <circle cx="240" cy="215" r="7"/><circle cx="170" cy="225" r="7"/><circle cx="200" cy="200" r="9"/>
+              </g>
+              <circle cx="200" cy="125" r="16" fill="#ffd84d"/>
+            </svg>
+          </div>
+          <div class="body">
+            <span class="tag open">Open now · Chapters 1–12</span>
+            <h3>Social Network Analysis</h3>
+            <p>Who is connected to whom, and why it matters: centrality, weak ties, communities, influence and how ideas and diseases spread, with Python labs on real network data.</p>
+            <div class="foot"><span>Networks · Data analysis</span><span class="go">Start <span class="arrow">→</span></span></div>
+          </div>
+        </a>
+        <a class="course-card" data-cat="ai" href="courses/machine-learning/index.html">
+          <div class="cover" style="background:var(--c-ml-deep)">
+            <span class="num">COURSE 09</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <g stroke="rgba(255,255,255,.55)" stroke-width="2" fill="none"><path d="M70 46 V206 H346"/></g>
+              <g stroke="#fff" stroke-width="1.8" stroke-dasharray="3 5" opacity=".7"><path d="M106 170 V188 M146 172 V152 M190 118 V138 M236 128 V108 M282 62 V82 M322 78 V62"/></g>
+              <path d="M84 200 L336 56" stroke="#ffd84d" stroke-width="4" stroke-linecap="round" fill="none"/>
+              <g fill="#fff"><circle cx="106" cy="168" r="8"/><circle cx="146" cy="176" r="8"/><circle cx="190" cy="116" r="8"/><circle cx="236" cy="132" r="8"/><circle cx="282" cy="60" r="8"/><circle cx="322" cy="82" r="8"/></g>
+            </svg>
+          </div>
+          <div class="body">
+            <span class="tag open">Open now · Chapters 1–12</span>
+            <h3>Machine Learning</h3>
+            <p>How computers learn from examples, explained from zero: every idea in plain words, every formula worked with numbers, from a first straight line to neural networks, with Python labs.</p>
+            <div class="foot"><span>Machine learning · AI</span><span class="go">Start <span class="arrow">→</span></span></div>
+          </div>
+        </a>
+        <a class="course-card" data-cat="prog" href="courses/data-structures/index.html">
+          <div class="cover" style="background:var(--c-ds-deep)">
+            <span class="num">COURSE 10</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <path d="M200 50 L115 120" stroke="rgba(255,255,255,.55)" stroke-width="2" fill="none"/><path d="M200 50 L285 120" stroke="#ffd84d" stroke-width="3" fill="none"/><path d="M115 120 L70 195" stroke="rgba(255,255,255,.55)" stroke-width="2" fill="none"/><path d="M115 120 L160 195" stroke="rgba(255,255,255,.55)" stroke-width="2" fill="none"/><path d="M285 120 L240 195" stroke="#ffd84d" stroke-width="3" fill="none"/><path d="M285 120 L330 195" stroke="rgba(255,255,255,.55)" stroke-width="2" fill="none"/><circle cx="200" cy="50" r="18" fill="#ffd84d"/><text x="200" y="55" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="500" fill="#13203a">50</text><circle cx="115" cy="120" r="18" fill="#fff"/><text x="115" y="125" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="500" fill="#13203a">30</text><circle cx="285" cy="120" r="18" fill="#ffd84d"/><text x="285" y="125" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="500" fill="#13203a">70</text><circle cx="70" cy="195" r="18" fill="#fff"/><text x="70" y="200" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="500" fill="#13203a">20</text><circle cx="160" cy="195" r="18" fill="#fff"/><text x="160" y="200" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="500" fill="#13203a">40</text><circle cx="240" cy="195" r="18" fill="#ffd84d"/><text x="240" y="200" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="500" fill="#13203a">60</text><circle cx="330" cy="195" r="18" fill="#fff"/><text x="330" y="200" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="500" fill="#13203a">80</text>
+            </svg>
+          </div>
+          <div class="body">
+            <span class="tag open">Open now · Chapters 1–12</span>
+            <h3>Data Structures</h3>
+            <p>Build lists, stacks, queues, trees, hash tables and graphs yourself in Java, and learn to tell which one is fast for which job.</p>
+            <div class="foot"><span>Programming · Java</span><span class="go">Start <span class="arrow">→</span></span></div>
+          </div>
+        </a>
+        <article class="course-card soon" data-cat="data">
+          <div class="cover" style="background:var(--c-la-deep)">
+            <span class="num">COURSE 11</span>
+            <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect x="50" y="36" width="300" height="180" rx="14" fill="#13203a" opacity=".85"/>
+              <g stroke="rgba(255,255,255,.18)" stroke-width="1"><path d="M76 176 H326 M76 136 H326 M76 96 H326"/></g>
+              <g fill="#fff" opacity=".85">
+                <rect x="90" y="146" width="22" height="30" rx="3"/><rect x="128" y="126" width="22" height="50" rx="3"/><rect x="166" y="136" width="22" height="40" rx="3"/>
+                <rect x="204" y="106" width="22" height="70" rx="3"/><rect x="242" y="96" width="22" height="80" rx="3"/>
+              </g>
+              <rect x="280" y="70" width="22" height="106" rx="3" fill="#ffd84d"/>
+              <path d="M101 140 L139 118 L177 126 L215 96 L253 84 L291 60" stroke="#ffd84d" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+              <circle cx="291" cy="60" r="6" fill="#ffd84d"/>
+              <g font-family="JetBrains Mono, monospace" font-size="11" fill="#8f9ab8"><text x="76" y="62">progress per week</text></g>
+            </svg>
+          </div>
+          <div class="body">
+            <span class="tag soon">In preparation</span>
+            <h3>Learning Analytics</h3>
+            <p>Using data about learners and learning to understand and improve education, with attention to ethics and privacy.</p>
+            <div class="foot"><span>Education · Data analysis</span><span>Coming soon</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="course-more">More courses will be added over the coming semesters.</p>
+    </div>
+  </section>
+
+  <!-- ============ ANATOMY ============ -->
+  <section class="block alt" id="lessons">
+    <div class="wrap">
+      <div class="block-head">
+        <div>
+          <span class="label">Anatomy of a lesson</span>
+          <h2>Built to support your learning, in class and beyond</h2>
+        </div>
+        <p>Once you know the shape of one lesson you know them all, so your attention goes on the ideas, not on finding your way around. Work through the parts in order; each one builds on the last.</p>
+      </div>
+
+      <div class="anatomy">
+        <div class="part">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5M8.5 7.5h7M8.5 11h5"/></svg></div>
+          <span class="step">01</span>
+          <h3>Definition</h3>
+          <p>The precise, formal definition first, then the same idea in plain words. If you can't restate it yourself, read it again.</p>
+        </div>
+        <div class="part">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1.2 1.2L7 5M3.5 12l1.2 1.2L7 11M3.5 18l1.2 1.2L7 17"/></svg></div>
+          <span class="step">02</span>
+          <h3>Worked examples</h3>
+          <p>From obvious to tricky. Every example has a hidden solution, so you can try it yourself first.</p>
+        </div>
+        <div class="part feature">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6"/><circle cx="18" cy="8" r="2.6"/><circle cx="10" cy="18" r="2.6"/><path d="M8.5 6.6l6.9 1M7 8.4l2.1 7.1M16.4 10.1l-4.7 5.9"/></svg></div>
+          <span class="step">03</span>
+          <h3>Simulation</h3>
+          <p>An interactive model of the concept. Change the inputs, step through the process, and build real intuition.</p>
+        </div>
+        <div class="part">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20l4.2-1L19 8.2 15.8 5 5 15.8z"/><path d="M13.8 7l3.2 3.2"/></svg></div>
+          <span class="step">04</span>
+          <h3>Hands-on activity</h3>
+          <p>Short tasks with a clear goal. Some check your answer instantly; others ask you to write and keep notes.</p>
+        </div>
+        <div class="part">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 18 7.5 6 12 18M4.8 14h5.4"/><circle cx="17" cy="15" r="3"/><path d="M20 12v6"/></svg></div>
+          <span class="step">05</span>
+          <h3>Glossary</h3>
+          <p>Every technical term in one searchable place, short enough to revise from the night before an exam.</p>
+        </div>
+        <div class="part">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.4 2.8 2.8L16.2 9.6"/></svg></div>
+          <span class="step">06</span>
+          <h3>Checkpoint</h3>
+          <p>Questions with an explanation for every answer. Score 70% or more and the lesson is marked complete.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SELF-STUDY ============ -->
+  <section class="block" id="self-study">
+    <div class="wrap">
+      <div class="block-head">
+        <div>
+          <span class="label">If you're studying on your own</span>
+          <h2>Four habits that make it stick</h2>
+        </div>
+        <p>Self-paced doesn't mean no pace. These habits are the difference between having read a lesson and actually knowing it.</p>
+      </div>
+      <div class="advice">
+        <div>
+          <h3>Short sessions, often</h3>
+          <p>One lesson in 45–60 minutes beats three crammed into an evening. Stop at the end of a part, not in the middle of one.</p>
+        </div>
+        <div>
+          <h3>Predict before you click</h3>
+          <p>In every example and simulation, decide what will happen <em>before</em> you reveal it. Being wrong is where the learning happens.</p>
+        </div>
+        <div>
+          <h3>Take the checkpoint honestly</h3>
+          <p>Answer without scrolling back. Under 70%? The feedback tells you exactly which part to revisit.</p>
+        </div>
+        <div>
+          <h3>Progress stays on your device</h3>
+          <p>No accounts. Your progress and notes are saved in this browser, so stick to one device and don't clear your browsing data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT THE COLLEGE ============ -->
+  <section class="block alt" id="about">
+    <div class="wrap">
+
+      <div class="about">
+        <figure class="aqb-logo">
+          <div class="aqb-plate"><img src="assets/img/aqb-logo.png" alt="Al-Quds Bard College for Arts and Sciences, Al-Quds University" width="350" height="268" loading="lazy"></div>
+          <figcaption class="glass">Abu Dis, Jerusalem<br><span>Main campus of Al-Quds University</span></figcaption>
+        </figure>
+
+        <div class="about-main">
+          <span class="label">About the college</span>
+          <h2>Al-Quds Bard College</h2>
+          <ul class="roles" aria-label="At a glance">
+            <li>Arts &amp; Sciences</li><li>Liberal arts education</li><li>Al-Quds University</li>
+          </ul>
+          <p class="role">Al-Quds Bard College for Arts and Sciences (AQB) · Al-Quds University · Palestine</p>
+
+          <div class="bio">
+            <p>Al-Quds Bard College offers a liberal arts education within Al-Quds University. Its undergraduate programs balance a broad general education with depth in a chosen specialization, across the natural and social sciences, computing, the humanities and the practicing arts.</p>
+            <p>Students graduate with two Bachelor of Arts degrees: one from Al-Quds University and one from Bard College. Classes are small, English is the main language of instruction, and teaching centres on writing, critical thinking and independent inquiry. The college also offers graduate study, including a Master of Arts in Teaching for Palestinian teachers.</p>
+          </div>
+
+          <div class="about-stats" role="list">
+            <div class="glass stat" role="listitem"><b><span data-count="4">4</span></b><small>Year undergraduate program</small></div>
+            <div class="glass stat" role="listitem"><b><span data-count="2">2</span></b><small>BA degrees for every graduate</small></div>
+            <div class="glass stat" role="listitem"><b>EN</b><small>Main language of instruction</small></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- How the undergraduate program works -->
+      <div class="sub-head">
+        <h3>How the undergraduate program works</h3>
+      </div>
+      <ul class="interests aqb-pillars">
+        <li><span class="i-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 8 12 13l9.5-5z"/><path d="M6 10.2V15c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.8"/></svg></span><b>A dual degree</b><p>A BA from Al-Quds University and a BA from Bard College, earned together.</p></li>
+        <li><span class="i-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg></span><b>The Core curriculum</b><p>Two years of reading demanding texts closely, in English and Arabic, and writing about them.</p></li>
+        <li><span class="i-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9 17.5 20 6.5"/></svg></span><b>Moderation</b><p>In the second year, students go before a moderation board to declare their major and minor.</p></li>
+        <li><span class="i-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16.5" cy="10" r="2.5"/><path d="M2.5 19c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8M14 15.2c2.6-.6 5.6.6 6.5 3.8"/></svg></span><b>Small classes</b><p>Student-centred learning built on writing, critical thinking and the free exchange of ideas.</p></li>
+      </ul>
+
+      <!-- Computer Science program -->
+      <div class="sub-head">
+        <h3>The Computer Science program</h3>
+      </div>
+      <div class="aqb-cs glass">
+        <div class="aqb-cs-text">
+          <p>The program gives students a broad foundation in computing and puts a strong emphasis on artificial intelligence and its applications. It ends with a capstone senior project, in which students design, build and present a complete computing system.</p>
+          <ul class="aqb-chips" aria-label="Areas of study">
+            <li>Programming</li><li>Data structures</li><li>Algorithms</li><li>Computer architecture</li><li>Operating systems</li><li>Databases</li><li>Networking</li><li>Software engineering</li><li class="ai">Machine learning</li><li class="ai">Deep learning</li><li class="ai">Data science</li><li class="ai">Computer vision</li><li class="ai">Robotics</li>
+          </ul>
+        </div>
+        <dl class="aqb-cs-facts">
+          <div><dt>Duration</dt><dd>4 years</dd></div>
+          <div><dt>To graduate</dt><dd>At least 130 credit hours</dd></div>
+          <div><dt>Degree</dt><dd>BA in Computer Science</dd></div>
+          <div><dt>Final year</dt><dd>Capstone senior project</dd></div>
+        </dl>
+      </div>
+
+      <!-- Online -->
+      <div class="sub-head">
+        <h3>Visit Al-Quds Bard College online</h3>
+      </div>
+      <div class="online">
+        <div class="online-side">
+          <a class="site-card" href="https://bard.alquds.edu/en/" target="_blank" rel="noopener">
+            <span class="site-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 4 5.6 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.6-4-9s1.4-6.5 4-9z"/></svg></span>
+            <span class="site-kicker">College website</span>
+            <b>bard.alquds.edu</b>
+            <span class="site-go">Visit the website <span class="arrow">↗</span></span>
+          </a>
+          <div class="glass link-panel">
+            <h4>Follow the college</h4>
+            <ul class="link-list">
+              <li><a href="https://www.facebook.com/AlQudsBardCollege" target="_blank" rel="noopener"><i class="b-ico brand round" style="--b:#1877f2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.4 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.4V14h2.7v8z"/></svg></i><span><b>Facebook</b><small>News and events</small></span><em aria-hidden="true">↗</em></a></li>
+              <li><a href="https://www.youtube.com/channel/UCshpcEqNk7fst6s1iqDFZIA/videos" target="_blank" rel="noopener"><i class="b-ico brand" style="--b:#e62117" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 8.6v6.8l5.8-3.4z"/></svg></i><span><b>YouTube</b><small>Videos from the college</small></span><em aria-hidden="true">↗</em></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="glass link-panel">
+          <h4>Learn more</h4>
+          <ul class="link-list">
+            <li><a href="https://bard.alquds.edu/en/about-aqb.html" target="_blank" rel="noopener"><i class="b-ico line" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5"/><path d="M4.5 9.5h15"/><path d="M6.5 10v7M10 10v7M14 10v7M17.5 10v7"/><path d="M3.5 20.5h17M4.5 17.5h15"/></svg></i><span><b>About AQB</b><small>Who the college is and what it stands for</small></span><em aria-hidden="true">↗</em></a></li>
+            <li><a href="https://bard.alquds.edu/en/academics/undergraduate-program.html" target="_blank" rel="noopener"><i class="b-ico line" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2.5 8 12 13l9.5-5z"/><path d="M6 10.2V15c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.8"/><path d="M21.5 8v5"/></svg></i><span><b>Undergraduate program</b><small>The dual degree, the Core curriculum and Moderation</small></span><em aria-hidden="true">↗</em></a></li>
+            <li><a href="https://bard.alquds.edu/en/academics/undergraduate-program/natural-sciences-computing-programs/computer-science-program.html" target="_blank" rel="noopener"><i class="b-ico line" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M9 9l-2 1.5L9 12M15 9l2 1.5-2 1.5"/></svg></i><span><b>Computer Science program</b><small>Goals, skills, careers and the academic plan</small></span><em aria-hidden="true">↗</em></a></li>
+            <li><a href="https://bard.alquds.edu/en/admission/undergraduate.html" target="_blank" rel="noopener"><i class="b-ico line" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></i><span><b>Admission</b><small>Undergraduate admission criteria</small></span><em aria-hidden="true">↗</em></a></li>
+            <li><a href="https://bard.alquds.edu/en/contact.html" target="_blank" rel="noopener"><i class="b-ico line" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></i><span><b>Contact the college</b><small>Main Campus, Abu Dis, Jerusalem, Palestine</small></span><em aria-hidden="true">↗</em></a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div><strong>Computer Science Courses</strong>© <span data-year>2026</span> Dr. Yazid M. Albadarin. Material for teaching and self-study.</div>
+    <div>No accounts, no tracking. Your progress is stored only in your browser.</div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js?v=137"></script>
+<script src="assets/js/af-sim.js?v=137"></script>
+<script>
+  // Hero background: a large argument network that labels itself, round by round, on a loop.
+  (() => {
+    const svg = document.getElementById("hero-bg");
+    const W = 1600, H = 900;
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    let seed = 7;
+    const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+    const nodes = [], edges = [];
+    const cols = 13, rows = 7;
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+      if (rnd() < 0.18) continue;
+      nodes.push([`n${r}_${c}`, Math.round(60 + c * 122 + (rnd() - .5) * 70), Math.round(70 + r * 128 + (rnd() - .5) * 60)]);
+    }
+    const byId = Object.fromEntries(nodes.map((n) => [n[0], n]));
+    nodes.forEach(([id, x, y]) => nodes.forEach(([id2, x2, y2]) => {
+      const d = Math.hypot(x - x2, y - y2);
+      if (id < id2 && d < 175 && rnd() < 0.55) edges.push(rnd() < 0.5 ? [id, id2] : [id2, id]);
+    }));
+    const ids = nodes.map((n) => n[0]);
+    const { steps } = AF.groundedSteps(ids, edges);
+    let labels = {}, i = 0;
+    const draw = (hl) => AF.draw(svg, { nodes, edges }, labels, { hl });
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      steps.forEach((s) => s.args.forEach((x) => (labels[x] = s.kind))); draw(); return;
+    }
+    draw();
+    const tick = () => {
+      if (i >= steps.length) { i = 0; labels = {}; draw(); return setTimeout(tick, 2200); }
+      const s = steps[i++];
+      s.args.forEach((x) => (labels[x] = s.kind));
+      draw(s.args);
+      setTimeout(tick, i >= steps.length ? 4000 : 1400);
+    };
+    setTimeout(tick, 1200);
+  })();
+
+  // Header: transparent over the hero, solid once the page scrolls.
+  (() => {
+    const head = document.querySelector(".site-head.overlay");
+    const hero = document.querySelector(".hero");
+    const on = () => head.classList.toggle("solid", hero.getBoundingClientRect().bottom < 90);
+    addEventListener("scroll", on, { passive: true }); on();
+  })();
+</script>
+<script>
+  // Course catalogue filter
+  (function () {
+    var btns = document.querySelectorAll('.filters button');
+    var cards = document.querySelectorAll('.course-grid .course-card');
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var f = b.dataset.filter;
+        btns.forEach(function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+        cards.forEach(function (c) { c.hidden = !(f === 'all' || c.dataset.cat === f); });
+      });
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+/* Emerging Technologies and Social Sciences: course-only components */
+.roadmap.rm-12 { grid-template-columns: repeat(12, 1fr); }
+.roadmap.rm-12::before { left: calc(100% / 24); right: calc(100% / 24); }
+.roadmap.rm-12 .rm-t { font-size: .8rem; }
+.roadmap.rm-12 a { padding: 0 3px; }
+@media (max-width: 1100px) {
+  .roadmap.rm-12 { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 112px; overflow-x: auto; padding-bottom: 8px; scrollbar-width: none; }
+  .roadmap.rm-12::before { left: 56px; right: auto; width: calc(112px * 11); }
+}
+
+/* chips, meters and small tables used by simulations */
+.ets-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.ets-chips button, .ets-chip { font: 600 .84rem var(--display); padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line-strong); color: #fff; background: #0b1530; cursor: pointer; white-space: normal; max-width: 100%; text-align: left; }
+.ets-chips button.on, .ets-chip.on { background: var(--c); border-color: var(--c); color: var(--night); }
+.ets-meter { height: 10px; border-radius: 6px; background: rgba(255,255,255,.08); overflow: hidden; margin: 6px 0 10px; }
+.ets-meter > span { display: block; height: 100%; background: var(--c); width: 0; transition: width .3s; }
+.ets-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 8px 0; }
+.ets-table th, .ets-table td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+.ets-table th { color: var(--c); font: 600 .84rem var(--display); }
+.ets-table td.num, .ets-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 480px) { .ets-table { font-size: .82rem; } .ets-table th, .ets-table td { padding: 5px 4px; } }
+
+/* a case or scenario box */
+.case { margin: 14px 0; padding: 14px 16px; border-radius: 12px; border: 1px dashed var(--line-strong); background: rgba(255,255,255,.03); }
+.case > b { display: block; font: 700 .95rem var(--display); color: var(--c); margin-bottom: 4px; }
+.case p { margin: 6px 0 0; }
+
+/* stakeholder map */
+.stake-grid { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 10px 0; }
+@media (max-width: 640px) { .stake-grid { grid-template-columns: minmax(0, 1fr); } }
+.stake-grid > div { min-width: 0; border: 1px solid var(--line-strong); border-radius: 10px; padding: 10px 12px; background: #0b1530; }
+.stake-grid > div > b { display: block; font: 700 .86rem var(--display); color: var(--c); margin-bottom: 4px; }
+
+/* keep simulation contents inside narrow screens */
+.lesson-section pre { max-width: 100%; overflow-x: auto; }
+.gz-stage > *, .sim > * { min-width: 0; }
+.sim .table-wrap { max-width: 100%; overflow-x: auto; }
+.sim select, .sorter select { max-width: 100%; min-width: 0; }
+.gz-sl select { grid-column: 1 / -1; width: 100%; max-width: 420px; }
+@media (max-width: 480px) { .ets-table { display: block; max-width: 100%; overflow-x: auto; } }

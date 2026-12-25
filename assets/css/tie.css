@@ -1,0 +1,45 @@
+/* Technology, Innovation, and Entrepreneurship: course-specific styles (venture lab worksheets, canvases, journal). */
+
+/* Worksheets in the venture lab */
+.worksheet { margin: 18px 0 24px; padding: 18px 18px 8px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.02); }
+.worksheet > h4 { margin: 0 0 6px; font: 700 1.02rem var(--display); color: #fff; }
+.worksheet > p.ws-hint { margin: 0 0 12px; color: var(--muted); font-size: .94rem; }
+.ws-field { display: block; margin: 0 0 14px; }
+.ws-field > span { display: block; font: 600 .9rem var(--display); color: var(--c); margin-bottom: 4px; }
+.ws-field > small { display: block; color: var(--muted); font-size: .86rem; margin: -2px 0 6px; }
+.ws-field textarea.notes { min-height: 84px; }
+.ws-grid { display: grid; gap: 12px 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 720px) { .ws-grid { grid-template-columns: minmax(0, 1fr); } }
+.ws-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 18px 0 6px; }
+.ws-actions .status, .journal-status { color: var(--muted); font-size: .9rem; }
+.journal-box { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 14px 0 26px; padding: 14px 16px; border-radius: 14px; border: 1px dashed var(--line-strong); }
+
+/* Business Model Canvas: nine blocks in the standard arrangement */
+.bmc { display: grid; gap: 8px; grid-template-columns: repeat(10, minmax(0, 1fr));
+  grid-template-areas: "kp kp ka ka vp vp cr cr cs cs" "kp kp kr kr vp vp ch ch cs cs" "co co co co co rs rs rs rs rs"; margin: 14px 0 20px; }
+.bmc > div { min-width: 0; border: 1px solid var(--line-strong); border-radius: 10px; padding: 10px; background: #0b1530; }
+.bmc > div > b { display: block; font: 700 .82rem var(--display); color: var(--c); margin-bottom: 4px; }
+.bmc > div > small { display: block; color: var(--muted); font-size: .78rem; line-height: 1.35; }
+.bmc > div ul { margin: 6px 0 0; padding-left: 16px; font-size: .86rem; }
+.bmc textarea.notes { min-height: 90px; font-size: .88rem; margin-top: 6px; }
+.bmc .kp { grid-area: kp; } .bmc .ka { grid-area: ka; } .bmc .kr { grid-area: kr; } .bmc .vp { grid-area: vp; } .bmc .cr { grid-area: cr; }
+.bmc .ch { grid-area: ch; } .bmc .cs { grid-area: cs; } .bmc .co { grid-area: co; } .bmc .rs { grid-area: rs; }
+.bmc > div.hot { border-color: var(--marker); box-shadow: 0 0 0 2px rgba(255,216,77,.25); }
+@media (max-width: 760px) { .bmc { grid-template-columns: minmax(0, 1fr); grid-template-areas: "cs" "vp" "ch" "cr" "rs" "kr" "ka" "kp" "co"; } }
+
+/* Small chips and meters used by several simulations */
+.tie-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.tie-chip { font: 600 .82rem var(--display); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line-strong); color: #fff; background: #0b1530; }
+.tie-chip.on { background: var(--c); border-color: var(--c); color: var(--night); }
+.tie-chip.warn { border-color: #ff8f8f; color: #ff8f8f; }
+.tie-meter { height: 10px; border-radius: 6px; background: rgba(255,255,255,.08); overflow: hidden; margin: 6px 0 10px; }
+.tie-meter > span { display: block; height: 100%; background: var(--c); width: 0; transition: width .3s; }
+.tie-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 8px 0; }
+.tie-table th, .tie-table td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+.tie-table th { color: var(--c); font: 600 .84rem var(--display); }
+.tie-table td.num, .tie-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 480px) {
+  .tie-table { font-size: .8rem; }
+  .tie-table th, .tie-table td { padding: 5px 4px; overflow-wrap: anywhere; }
+  .tie-table th { font-size: .76rem; }
+}

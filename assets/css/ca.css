@@ -1,0 +1,57 @@
+/* Computational Argumentation course: course-only components */
+.roadmap.rm-14 { grid-template-columns: repeat(14, 1fr); }
+.roadmap.rm-14::before { left: calc(100% / 28); right: calc(100% / 28); }
+.roadmap.rm-14 .rm-t { font-size: .78rem; }
+.roadmap.rm-14 a { padding: 0 2px; }
+@media (max-width: 1100px) {
+  .roadmap.rm-14 { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 112px; overflow-x: auto; padding-bottom: 8px; scrollbar-width: none; }
+  .roadmap.rm-14::before { left: 56px; right: auto; width: calc(112px * 13); }
+}
+
+/* argument text with highlighted units */
+.argtext { font-family: var(--serif, inherit); line-height: 1.9; padding: 14px 16px; border-radius: 12px; background: rgba(255,255,255,.04); border: 1px solid var(--line); }
+.argtext .u { padding: 2px 4px; border-radius: 5px; cursor: pointer; transition: background .15s, box-shadow .15s; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.argtext .u:hover { box-shadow: 0 0 0 1px var(--line-strong); }
+.argtext .u sup { font: 700 .7rem var(--display); margin-left: 2px; opacity: .8; }
+.argtext .u.c { background: rgba(255, 216, 77, .22); }
+.argtext .u.p { background: rgba(92, 200, 255, .2); }
+.argtext .u.o { background: rgba(255, 143, 143, .2); }
+.argtext .u.n { background: transparent; opacity: .75; }
+.arg-key { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 8px 0 0; font: .82rem var(--display); }
+.arg-key span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.arg-key .k-c::before { background: rgba(255, 216, 77, .6); }
+.arg-key .k-p::before { background: rgba(92, 200, 255, .6); }
+.arg-key .k-o::before { background: rgba(255, 143, 143, .6); }
+.arg-key .k-n::before { background: transparent; border: 1px solid var(--line-strong); }
+
+/* argument diagrams and attack graphs drawn in SVG */
+.ca-graph { width: 100%; height: auto; display: block; }
+.ca-graph .nd rect, .ca-graph .nd circle { fill: #1b2a4d; stroke: var(--line-strong); stroke-width: 1.5; }
+.ca-graph .nd text { fill: var(--text); font: 600 13px var(--display); text-anchor: middle; dominant-baseline: middle; }
+.ca-graph .nd.in circle, .ca-graph .nd.in rect { stroke: #51cf66; stroke-width: 3; }
+.ca-graph .nd.out circle, .ca-graph .nd.out rect { stroke: #ff8f8f; stroke-width: 3; opacity: .7; }
+.ca-graph .nd.und circle, .ca-graph .nd.und rect { stroke: #ffd84d; stroke-width: 3; stroke-dasharray: 5 4; }
+.ca-graph .nd.sel circle, .ca-graph .nd.sel rect { fill: color-mix(in srgb, var(--c) 35%, #1b2a4d); }
+.ca-graph .ed { fill: none; stroke-width: 2; }
+.ca-graph .ed.sup { stroke: #51cf66; }
+.ca-graph .ed.att { stroke: #ff8f8f; }
+.ca-graph .ed.und { stroke: #ffd84d; stroke-dasharray: 6 4; }
+.ca-graph .lbl { fill: var(--muted, #aab); font: 11px var(--mono, monospace); text-anchor: middle; }
+
+/* chips for selecting units or arguments */
+.ca-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.ca-chips button { font: 600 .85rem var(--display); padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line-strong); background: transparent; color: var(--text); cursor: pointer; }
+.ca-chips button[aria-pressed="true"] { background: var(--c); color: var(--night, #0b1530); border-color: var(--c); }
+
+/* notebook download box on lab pages */
+.nb-box { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding: 16px 18px; margin: 18px 0; border-radius: 14px; border: 1px solid var(--line-strong); background: var(--c-wash); }
+.nb-box p { margin: 0; flex: 1 1 260px; font-size: .95rem; }
+.code-steps pre { max-height: 360px; overflow: auto; }
+.example-mini { margin: 14px 0; padding: 12px 16px; border-radius: 12px; border: 1px dashed var(--line-strong); }
+.example-mini p { margin: 0; line-height: 1.8; }
+.lesson-section pre { max-width: 100%; overflow-x: auto; }
+/* keep simulation contents inside narrow screens */
+.gz-stage > *, .sim > * { min-width: 0; }
+.sim .table-wrap { max-width: 100%; overflow-x: auto; }
+.ca-chips button { white-space: normal; max-width: 100%; text-align: left; }
+.sim select, .sorter select { max-width: 100%; min-width: 0; }

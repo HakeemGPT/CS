@@ -1,0 +1,68 @@
+/* Social Network Analysis course: course-only components */
+.roadmap.rm-12 { grid-template-columns: repeat(12, 1fr); }
+.roadmap.rm-12::before { left: calc(100% / 24); right: calc(100% / 24); }
+.roadmap.rm-12 .rm-t { font-size: .8rem; }
+.roadmap.rm-12 a { padding: 0 3px; }
+@media (max-width: 1100px) {
+  .roadmap.rm-12 { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 112px; overflow-x: auto; padding-bottom: 8px; scrollbar-width: none; }
+  .roadmap.rm-12::before { left: 56px; right: auto; width: calc(112px * 11); }
+}
+
+/* network drawings in SVG: <svg class="net"> with g.nd (circle + text) and line.ed */
+.net { width: 100%; height: auto; display: block; max-width: 560px; margin: 0 auto; }
+.net .ed { stroke: rgba(255,255,255,.35); stroke-width: 2; fill: none; }
+.net .ed.hi { stroke: var(--c); stroke-width: 3.5; }
+.net .ed.dim { opacity: .25; }
+.net .ed.neg { stroke: #ff8f8f; stroke-dasharray: 6 4; }
+.net .ed.pos { stroke: #51cf66; }
+.net .ed.br { stroke: #ffd84d; stroke-width: 3.5; }
+.net .nd circle { fill: #1b2a4d; stroke: var(--line-strong); stroke-width: 1.6; }
+.net .nd text { fill: var(--text); font: 600 12px var(--display); text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.net .nd.hi circle { fill: var(--c); stroke: var(--c); }
+.net .nd.hi text { fill: var(--night, #0b1530); }
+.net .nd.sel circle { stroke: #ffd84d; stroke-width: 3.5; }
+.net .nd.dim { opacity: .35; }
+.net .nd.g1 circle { fill: #2b4fd8; } .net .nd.g2 circle { fill: #b35c0f; } .net .nd.g3 circle { fill: #2b8a3e; } .net .nd.g4 circle { fill: #b02a5e; }
+.net .nd[tabindex] { cursor: pointer; outline: none; }
+.net .nd[tabindex]:focus-visible circle { stroke: #fff; stroke-width: 3; }
+.net .lbl { fill: var(--muted, #aab); font: 11px var(--mono, monospace); text-anchor: middle; }
+.net-key { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 6px 0 0; font: .82rem var(--display); color: var(--muted, #aab); }
+
+/* adjacency matrices */
+.adj { border-collapse: collapse; font: 500 .85rem var(--mono, monospace); margin: 8px 0; }
+.adj th, .adj td { width: 2.1em; height: 2.1em; text-align: center; border: 1px solid var(--line); padding: 0; }
+.adj th { color: var(--c); font-family: var(--display); }
+.adj td.on { background: color-mix(in srgb, var(--c) 30%, transparent); font-weight: 700; }
+
+/* chips, meters and small tables used by simulations */
+.sna-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.sna-chips button { font: 600 .84rem var(--display); padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line-strong); color: #fff; background: #0b1530; cursor: pointer; white-space: normal; max-width: 100%; text-align: left; }
+.sna-chips button.on, .sna-chips button[aria-pressed="true"] { background: var(--c); border-color: var(--c); color: var(--night); }
+.sna-meter { height: 10px; border-radius: 6px; background: rgba(255,255,255,.08); overflow: hidden; margin: 6px 0 10px; }
+.sna-meter > span { display: block; height: 100%; background: var(--c); width: 0; transition: width .3s; }
+.sna-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 8px 0; }
+.sna-table th, .sna-table td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+.sna-table th { color: var(--c); font: 600 .84rem var(--display); }
+.sna-table td.num, .sna-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 480px) { .sna-table { font-size: .82rem; } .sna-table th, .sna-table td { padding: 5px 4px; } }
+
+/* a case or scenario box */
+.case { margin: 14px 0; padding: 14px 16px; border-radius: 12px; border: 1px dashed var(--line-strong); background: rgba(255,255,255,.03); }
+.case > b { display: block; font: 700 .95rem var(--display); color: var(--c); margin-bottom: 4px; }
+.case p { margin: 6px 0 0; }
+
+/* notebook download box on lab pages */
+.nb-box { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; padding: 16px 18px; margin: 18px 0; border-radius: 14px; border: 1px solid var(--line-strong); background: var(--c-wash); }
+.nb-box p { margin: 0; flex: 1 1 260px; font-size: .95rem; }
+.code-steps pre { max-height: 360px; overflow: auto; }
+
+/* keep simulation contents inside narrow screens */
+.lesson-section pre { max-width: 100%; overflow-x: auto; }
+.gz-stage > *, .sim > * { min-width: 0; }
+.sim .table-wrap { max-width: 100%; overflow-x: auto; }
+.sim select, .sorter select { max-width: 100%; min-width: 0; }
+.gz-sl select { grid-column: 1 / -1; width: 100%; max-width: 420px; }
+.net .ed.ar { fill: rgba(255,255,255,.5); stroke: none; }
+.net .ed.ar.hi { fill: var(--c); }
+.net .ed.ar.neg { fill: #ff8f8f; }
+.net .ed.ar.dim { opacity: .25; }
