@@ -1,0 +1,13 @@
+code,name,category,price,stock,delivered
+S01,Stapler,office,18.50,40,2026-03-02
+S02, Eraser ,writing,2.00,200,2026-03-02
+S03,Marker,Writing,6.50,90,2026-03-02
+S04,Glue stick,office,"5,50",60,2026-03-04
+S05,Scissors,ofice,14.00,25,2026-03-04
+S06,Folder,paper,4.00,,2026-03-04
+S07,Globe,office,,3,2026-03-09
+S03,Marker,writing,6.50,90,2026-03-02
+S08,"Envelopes, large",paper,12.00,70,09/03/2026
+S09,Wall calendar,paper,30.00,twelve,2026-03-09
+S10,School bag,bags,135.00,11,2026-02-30
+S11,pen,writing,3.00,100,2026-03-09

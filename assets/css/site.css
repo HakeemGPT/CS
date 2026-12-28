@@ -37,6 +37,9 @@
   --c-sna: #ffa94d;    --c-sna-deep: #b35c0f;    --c-sna-wash: rgba(255, 169, 77, .12);
   --c-ml: #a9e34b;     --c-ml-deep: #4f7a0b;     --c-ml-wash: rgba(169, 227, 75, .12);
   --c-ds: #ff8787;     --c-ds-deep: #a8323a;     --c-ds-wash: rgba(255, 135, 135, .12);
+  --c-db: #e599f7;     --c-db-deep: #862e9c;     --c-db-wash: rgba(229, 153, 247, .12);
+  --c-ai: #63e6be;     --c-ai-deep: #17614a;     --c-ai-wash: rgba(99, 230, 190, .12);
+  --c-ga: #e8b98a;     --c-ga-deep: #75461d;     --c-ga-wash: rgba(232, 185, 138, .12);
   --c-la: #66d9e8;     --c-la-deep: #1864ab;     --c-la-wash: rgba(102, 217, 232, .12);
 
   /* Status */
